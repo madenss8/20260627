@@ -5,6 +5,7 @@ import {
   DeploymentUnitOutlined,
   ExperimentOutlined,
   InboxOutlined,
+  SafetyCertificateOutlined,
   SettingOutlined,
   LogoutOutlined,
   UserOutlined,
@@ -23,6 +24,7 @@ const menuItems = [
   { key: '/production', icon: <DeploymentUnitOutlined />, label: '生产批次管理' },
   { key: '/quality', icon: <ExperimentOutlined />, label: '质量安全检测' },
   { key: '/warehouse', icon: <InboxOutlined />, label: '仓储库存管理' },
+  { key: '/permission', icon: <SafetyCertificateOutlined />, label: '权限管理' },
   { key: '/settings', icon: <SettingOutlined />, label: '系统配置' },
 ]
 

@@ -6,6 +6,7 @@ import Settings from './pages/Settings'
 import ProductionBatch from './pages/modules/ProductionBatch'
 import QualityInspection from './pages/modules/QualityInspection'
 import Warehouse from './pages/modules/Warehouse'
+import Permission from './pages/modules/Permission'
 
 export default function AppRoutes() {
   return (
@@ -16,6 +17,7 @@ export default function AppRoutes() {
         <Route path="/production" element={<ProductionBatch />} />
         <Route path="/quality" element={<QualityInspection />} />
         <Route path="/warehouse" element={<Warehouse />} />
+        <Route path="/permission" element={<Permission />} />
         <Route path="/settings" element={<Settings />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
